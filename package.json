@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-text-library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "wwdok",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wwdok/DSH_clipboard.git"
+  },
+  "homepage": "https://github.com/wwdok/DSH_clipboard#readme",
+  "bugs": {
+    "url": "https://github.com/wwdok/DSH_clipboard/issues"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check store.js && node --check watcher.js && node --check orb.js"
+  },
+  "description": "A local clipboard library for text and screenshots with a left-sidebar entry, automatic capture, inline draft editing, a configurable screenshot folder, a customizable paper-styled floating orb (external always-on-top window on Windows), daily clearing, and favorites.",
+  "keywords": [
+    "dsh-plugin",
+    "clipboard",
+    "screenshots",
+    "draft",
+    "favorites"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "store.js",
+    "watcher.js",
+    "orb.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "screenshots.json",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

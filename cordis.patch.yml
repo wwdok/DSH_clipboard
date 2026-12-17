@@ -1,0 +1,3 @@
+- insert:
+    - id: text-library
+      name: '@local/dsh-text-library'

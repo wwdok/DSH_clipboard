@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#4E3B22" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="step1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9ED"/>
+      <stop offset="1" stop-color="#F8E8CF"/>
+    </linearGradient>
+    <linearGradient id="step2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDF5E7"/>
+      <stop offset="1" stop-color="#F1DFC2"/>
+    </linearGradient>
+    <linearGradient id="step3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF1DE"/>
+      <stop offset="1" stop-color="#EBD5B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" fill="#FBF7EF"/>
+  <text x="600" y="58" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="24" font-weight="700" fill="#3D3023">一天的剪贴板，变成一张草稿纸</text>
+  <text x="600" y="86" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#9A8770">复制、整理、收藏，剩下的交给每日清空</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="125" width="320" height="190" rx="20" fill="url(#step1)" stroke="#EDD9B8"/>
+  </g>
+  <rect x="96" y="149" width="74" height="26" rx="9" fill="#FFFDF8" stroke="#EBD6B2"/>
+  <text x="109" y="167" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#9B7B4E">01 · 复制</text>
+  <g transform="translate(319 144)">
+    <rect x="0" y="0" width="42" height="48" rx="9" fill="#E6B15B"/>
+    <rect x="12" y="-5" width="18" height="13" rx="5" fill="#8A5A16"/>
+    <path d="M10 20H32M10 27H32M10 34H24" stroke="#FFF8EA" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="96" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#3D3023">自动收录文字和截图</text>
+  <text x="96" y="255" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">复制多少就保留多少，</text>
+  <text x="96" y="275" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">不按固定条数淘汰，也不截断长文本。</text>
+
+  <!-- arrow 1 -->
+  <path d="M401 218H445" stroke="#C4A77C" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M436 209L446 218L436 227" stroke="#C4A77C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="455" y="125" width="320" height="190" rx="20" fill="url(#step2)" stroke="#EAD5B3"/>
+  </g>
+  <rect x="481" y="149" width="74" height="26" rx="9" fill="#FFFDF8" stroke="#EBD6B2"/>
+  <text x="494" y="167" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#9B7B4E">02 · 整理</text>
+  <g transform="translate(704 142)">
+    <rect x="0" y="0" width="42" height="50" rx="10" fill="#FFFDF8" stroke="#D8BE92"/>
+    <path d="M10 18H32M10 25H30M10 32H24" stroke="#8A6840" stroke-width="2" stroke-linecap="round"/>
+    <path d="M30 35L36 41L45 28" stroke="#7EA56A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="481" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#3D3023">像草稿一样继续写</text>
+  <text x="481" y="255" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">每条文字都能就地二次编辑，</text>
+  <text x="481" y="275" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">喜欢的点星收藏，永久保留。</text>
+
+  <!-- arrow 2 -->
+  <path d="M786 218H830" stroke="#C4A77C" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M821 209L831 218L821 227" stroke="#C4A77C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="840" y="125" width="320" height="190" rx="20" fill="url(#step3)" stroke="#E8D1AC"/>
+  </g>
+  <rect x="866" y="149" width="74" height="26" rx="9" fill="#FFFDF8" stroke="#EBD6B2"/>
+  <text x="879" y="167" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#9B7B4E">03 · 每日清空</text>
+  <g transform="translate(1089 142)">
+    <circle cx="24" cy="25" r="25" fill="#FEF5E7" stroke="#D8BE92"/>
+    <circle cx="24" cy="25" r="15" stroke="#9B7B4E" stroke-width="2.2"/>
+    <path d="M24 16V25L30 29" stroke="#9B7B4E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="866" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="17" font-weight="700" fill="#3D3023">每天清空，收藏不动</text>
+  <text x="866" y="255" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">默认零点自动清空，也可以改成</text>
+  <text x="866" y="275" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#806B52">适合你的时间；关机后下次启动补清。</text>
+
+  <rect x="70" y="340" width="1090" height="1" fill="#EDE2D0"/>
+  <text x="600" y="364" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#A18E77">本地优先 · 不发送到网络 · 数据文件与截图目录都由你掌控</text>
+</svg>
