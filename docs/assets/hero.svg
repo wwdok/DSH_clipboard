@@ -6,6 +6,9 @@
     <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
       <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#4E3B22" flood-opacity="0.06"/>
     </filter>
+    <clipPath id="fishClip">
+      <rect x="145.467" y="11.5215" width="23.16" height="17.0435"/>
+    </clipPath>
     <clipPath id="windowClip">
       <rect x="40" y="40" width="1120" height="640" rx="24"/>
     </clipPath>
@@ -18,9 +21,8 @@
     <rect x="259" y="40" width="1" height="640" fill="#E9E5DE"/>
 
     <!-- DeepSeek Harness brand, top-left -->
-    <g transform="translate(62 64)">
-      <circle cx="12" cy="12" r="12" fill="#1D1D20"/>
-      <path d="M6 14c3-7 9-8 12-4 2 3 0 7-4 7-3 0-5-2-5-4 0 2 2 3 4 3" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(62 64) scale(0.95) translate(-145.467 -11.5215)">
+      <path d="M168.384 12.9517C168.138 12.8317 168.033 13.0607 167.889 13.1767C167.84 13.2142 167.799 13.2632 167.757 13.3082C167.399 13.6912 166.98 13.9427 166.433 13.9127C165.632 13.8677 164.949 14.1192 164.345 14.7312C164.217 13.9767 163.79 13.5262 163.141 13.2372C162.802 13.0872 162.458 12.9367 162.22 12.6102C162.054 12.3776 162.009 12.1186 161.926 11.8631C161.873 11.7091 161.82 11.5516 161.643 11.5251C161.45 11.4951 161.375 11.6566 161.299 11.7916C160.997 12.3436 160.88 12.9517 160.892 13.5677C160.918 14.9532 161.503 16.0568 162.666 16.8418C162.798 16.9318 162.832 17.0218 162.79 17.1533C162.711 17.4238 162.617 17.6863 162.534 17.9568C162.481 18.1293 162.402 18.1673 162.217 18.0918C161.579 17.8253 161.028 17.4308 160.541 16.9543C159.714 16.1548 158.967 15.2722 158.035 14.5812C157.816 14.4197 157.597 14.2697 157.37 14.1267C156.419 13.2032 157.495 12.4446 157.744 12.3546C158.004 12.2606 157.834 11.9376 156.993 11.9416C156.151 11.9451 155.381 12.2271 154.4 12.6027C154.256 12.6592 154.105 12.7002 153.951 12.7342C153.06 12.5652 152.135 12.5277 151.169 12.6367C149.35 12.8392 147.897 13.6992 146.829 15.1672C145.546 16.9318 145.244 18.9368 145.613 21.0279C146.002 23.232 147.127 25.0565 148.855 26.4831C150.648 27.9621 152.713 28.6871 155.068 28.5481C156.499 28.4656 158.091 28.2741 159.888 26.7536C160.341 26.9791 160.816 27.0691 161.605 27.1366C162.212 27.1931 162.797 27.1066 163.25 27.0126C163.96 26.8626 163.911 26.2056 163.654 26.0851C161.575 25.1165 162.031 25.5105 161.616 25.1915C162.673 23.9415 164.287 21.7194 164.785 18.6938C164.834 18.3598 164.896 17.8893 164.889 17.6188C164.885 17.4538 164.923 17.3898 165.111 17.3708C165.632 17.3108 166.138 17.1683 166.603 16.9128C167.95 16.1768 168.494 14.9677 168.622 13.5187C168.641 13.2972 168.618 13.0682 168.384 12.9517ZM156.642 25.9951C154.626 24.4105 153.649 23.889 153.245 23.9115C152.868 23.934 152.936 24.366 153.019 24.6475C153.106 24.9255 153.219 25.117 153.377 25.361C153.487 25.5225 153.562 25.7625 153.268 25.9431C152.619 26.3446 151.49 25.808 151.437 25.7815C150.124 25.008 149.025 23.987 148.251 22.5905C147.504 21.2464 147.07 19.8044 146.998 18.2653C146.979 17.8938 147.089 17.7623 147.459 17.6948C147.946 17.6048 148.448 17.5858 148.934 17.6573C150.992 17.9578 152.743 18.8773 154.211 20.3344C155.049 21.1639 155.683 22.1554 156.336 23.124C157.03 24.1525 157.777 25.1325 158.729 25.9361C159.065 26.2176 159.333 26.4316 159.589 26.5896C158.816 26.6761 157.525 26.6946 156.642 25.9961V25.9951ZM157.608 19.7814C157.608 19.6164 157.74 19.4849 157.906 19.4849C157.943 19.4849 157.977 19.4924 158.008 19.5034C158.049 19.5184 158.087 19.5409 158.117 19.5749C158.17 19.6274 158.2 19.7024 158.2 19.7814C158.2 19.9464 158.068 20.0779 157.902 20.0779C157.736 20.0779 157.608 19.9464 157.608 19.7814ZM160.608 21.3204C160.416 21.3994 160.223 21.4669 160.038 21.4744C159.751 21.4894 159.438 21.3729 159.268 21.2304C159.004 21.0089 158.815 20.8849 158.736 20.4984C158.702 20.3334 158.721 20.0779 158.751 19.9314C158.819 19.6159 158.744 19.4134 158.521 19.2294C158.34 19.0793 158.11 19.0378 157.857 19.0378C157.762 19.0378 157.676 18.9963 157.611 18.9628C157.506 18.9103 157.419 18.7788 157.502 18.6173C157.528 18.5648 157.657 18.4373 157.687 18.4148C158.03 18.2193 158.426 18.2833 158.793 18.4298C159.132 18.5688 159.389 18.8238 159.759 19.1844C160.136 19.6199 160.204 19.7399 160.419 20.0669C160.589 20.3224 160.744 20.5849 160.85 20.8854C160.914 21.0729 160.831 21.2264 160.608 21.3204Z" fill="#1D1D20" clip-path="url(#fishClip)"/>
     </g>
     <text x="92" y="83" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#1D1D20">deepseek</text>
     <rect x="184" y="68" width="64" height="18" rx="9" fill="#2D2D31"/>
@@ -32,32 +34,32 @@
     <text x="104" y="135" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#4E463C">新会话</text>
 
     <!-- Sidebar navigation (simplified; unrelated workspace/account rows omitted) -->
-    <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" fill="#6F665A" font-size="13">
-      <circle cx="80" cy="180" r="4" fill="#D9962E"/>
-      <text x="98" y="185">OpenMotion</text>
-
-      <rect x="74" y="203" width="12" height="12" rx="3" stroke="#8C7D68" stroke-width="1.3"/>
+    <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" fill="#3F382F" font-size="13">
+      <g transform="translate(72 200)">
+        <path d="M2 2h4v2a1.5 1.5 0 1 0 3 0V2h3v4h2a1.5 1.5 0 1 1 0 3h-2v4h-3v-2a1.5 1.5 0 1 0-3 0v2H2V9h2a1.5 1.5 0 1 1 0-3H2Z" stroke="#3B352D" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+      </g>
       <text x="98" y="214">插件</text>
 
-      <path d="M76 244h6v6h-6zM84 244h4v4h-4zM76 252h4v4h-4zM84 252h6v6h-6z" stroke="#8C7D68" stroke-width="1.2"/>
-      <text x="98" y="254">插件市场</text>
-
-      <circle cx="80" cy="291" r="5" stroke="#8C7D68" stroke-width="1.3"/>
-      <path d="M80 288v3l2 1" stroke="#8C7D68" stroke-width="1.2" stroke-linecap="round"/>
-      <text x="98" y="296">自动化任务</text>
+      <circle cx="80" cy="243" r="6" fill="none" stroke="#3B352D" stroke-width="1.3"/>
+      <path d="M80 238v5l3 2" fill="none" stroke="#3B352D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="98" y="248">自动化任务</text>
     </g>
 
-    <rect x="64" y="320" width="172" height="38" rx="10" fill="#EFEEEB"/>
-    <g transform="translate(76 331)">
+    <rect x="64" y="272" width="172" height="38" rx="10" fill="#EFEEEB"/>
+    <g transform="translate(76 283)">
       <rect x="0" y="0" width="14" height="17" rx="3.5" stroke="#3D362E" stroke-width="1.4"/>
       <rect x="4" y="-3" width="6" height="5" rx="1.8" fill="#3D362E"/>
       <path d="M4 7h6M4 10h4" stroke="#3D362E" stroke-width="1.2" stroke-linecap="round"/>
     </g>
-    <text x="98" y="344" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#2D241B">剪贴板</text>
+    <text x="98" y="296" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#2D241B">剪贴板</text>
 
-    <circle cx="80" cy="384" r="4" fill="#A99A82"/>
-    <circle cx="86" cy="384" r="4" fill="#A99A82"/>
-    <text x="98" y="388" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#6F665A">更多</text>
+    <g transform="translate(74 329)" fill="#3F382F">
+      <rect x="0" y="0" width="4.2" height="4.2" rx="1.2"/>
+      <rect x="7" y="0" width="4.2" height="4.2" rx="1.2"/>
+      <rect x="0" y="7" width="4.2" height="4.2" rx="1.2"/>
+      <rect x="7" y="7" width="4.2" height="4.2" rx="1.2"/>
+    </g>
+    <text x="98" y="340" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#3F382F">更多</text>
 
     <!-- Main header -->
     <text x="286" y="83" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#A18E77">只保存在本机</text>
@@ -77,12 +79,12 @@
     <circle cx="320" cy="186" r="7.5" stroke="#B9781B" stroke-width="2"/>
     <path d="M320 181V186L324 189" stroke="#B9781B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="350" y="181" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#3D3023">每天 00:00 自动清空未收藏内容</text>
-    <text x="350" y="203" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">不同于windows系统自带的clipboard只能保留固定长度的剪贴板内容，而且还不能编辑。该插件不管你复制了10 条还是 100 条都会保留，只有你删</text>
-    <text x="350" y="220" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">除、收藏或清空会离开列表。清空只清理当日未收藏的记录。</text>
-    <text x="350" y="237" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">你可以在设置里设置每日清空的时间</text>
-    <text x="350" y="260" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#8B7152">下次清空：12/18 02:00 · 还有 12 小时 54 分钟</text>
-    <rect x="1034" y="168" width="50" height="26" rx="7" fill="#FFF9EF" stroke="#E7C99B"/>
-    <text x="1059" y="185" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#5B4933">设置</text>
+    <text x="350" y="210" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">不同于windows系统自带的clipboard只能保留固定长度的剪贴板内容，而且还不能编辑。该插件不管你复制了10 条还是 100 条都会保留，只有你删</text>
+    <text x="350" y="227" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">除、收藏或清空会离开列表。清空只清理当日未收藏的记录。</text>
+    <text x="350" y="244" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">你可以在设置里设置每日清空的时间</text>
+    <text x="350" y="267" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#8B7152">下次清空：12/18 02:00 · 还有 12 小时 54 分钟</text>
+    <rect x="1034" y="166" width="50" height="24" rx="7" fill="#FFF9EF" stroke="#E7C99B"/>
+    <text x="1059" y="182" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#5B4933">设置</text>
 
     <!-- Floating orb switch -->
     <rect x="286" y="294" width="840" height="42" rx="12" fill="#FFFDFC" stroke="#E8E3DA"/>
@@ -93,10 +95,10 @@
 
     <!-- Input mode -->
     <text x="286" y="360" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#4E3A25">录入方式</text>
-    <rect x="286" y="372" width="270" height="38" rx="10" fill="#F5F3EF" stroke="#E7E1D7"/>
+    <rect x="286" y="372" width="196" height="38" rx="10" fill="#F5F3EF" stroke="#E7E1D7"/>
     <rect x="290" y="376" width="126" height="30" rx="8" fill="#FFFDFC" stroke="#E7E1D7"/>
     <text x="300" y="396" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#3D3023">自动捕获文字/截图</text>
-    <text x="432" y="396" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#8A7C69">手动粘贴</text>
+    <text x="426" y="396" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#8A7C69">手动录入</text>
 
     <!-- Toolbar -->
     <rect x="286" y="420" width="166" height="32" rx="9" fill="#F5F3EF"/>
@@ -120,31 +122,45 @@
     <rect x="304" y="474" width="58" height="18" rx="6" fill="#FBF2E4"/>
     <text x="313" y="487" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#9B7B4E">自动捕获</text>
     <text x="372" y="487" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#A9967D">13:04</text>
-    <g stroke="#C9BEAD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M1036 477l1.3 2.3 2.7.4-2 1.9.5 2.7-2.5-1.4-2.5 1.4.5-2.7-2-1.9 2.7-.4z"/>
-      <rect x="1051" y="477" width="8" height="10" rx="2"/>
-      <path d="M1053 475h4v2h-4zM1054 481h4M1054 484h3"/>
-      <path d="M1067 486l8-8 3 3-8 8h-3z"/>
-      <path d="M1082 475h9M1084 475v-1h5v1M1083 477l1 9h7l1-9"/>
-    </g>
-    <text x="304" y="520" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">项目周报：本周完成了剪贴板历史、截图归档和每日清空规则，下周继续打磨桌面悬浮球。</text>
-    <text x="304" y="537" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">保存为草稿 · 可继续编辑</text>
-    <text x="1098" y="537" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">88 字</text>
+    <svg x="1030" y="472" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.4l2.65 5.37 5.93.86-4.29 4.18 1.01 5.9L12 16.92l-5.3 2.79 1.01-5.9-4.29-4.18 5.93-.86z"/>
+    </svg>
+    <svg x="1050" y="472" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/>
+      <path d="M15.5 8.5V6.8a2.3 2.3 0 0 0-2.3-2.3H6.8a2.3 2.3 0 0 0-2.3 2.3v6.4a2.3 2.3 0 0 0 2.3 2.3h1.7"/>
+    </svg>
+    <svg x="1070" y="472" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.8 19.2l1-4.1L16.4 4.5a2.1 2.1 0 0 1 3 0l.1.1a2.1 2.1 0 0 1 0 3L8.9 18.2l-4.1 1Z"/>
+      <path d="M14.8 6.1l3.1 3.1M5.8 15.1l3.1 3.1"/>
+    </svg>
+    <svg x="1090" y="472" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 7h15M9.5 7V5.2c0-.66.54-1.2 1.2-1.2h2.6c.66 0 1.2.54 1.2 1.2V7M7 7l.8 12.1c.05.77.7 1.4 1.5 1.4h5.4c.8 0 1.45-.63 1.5-1.4L17 7"/>
+      <path d="M10 11v5.5M14 11v5.5"/>
+    </svg>
+    <text x="304" y="520" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">此处是你复制的文本或图片，占位示意</text>
+    <text x="1098" y="537" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">17 字</text>
 
     <!-- Card 2 -->
     <rect x="304" y="562" width="58" height="18" rx="6" fill="#FBF2E4"/>
     <text x="313" y="575" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#9B7B4E">自动捕获</text>
     <text x="372" y="575" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#A9967D">13:03</text>
-    <g stroke="#C9BEAD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M1036 565l1.3 2.3 2.7.4-2 1.9.5 2.7-2.5-1.4-2.5 1.4.5-2.7-2-1.9 2.7-.4z"/>
-      <rect x="1051" y="565" width="8" height="10" rx="2"/>
-      <path d="M1053 563h4v2h-4zM1054 569h4M1054 572h3"/>
-      <path d="M1067 574l8-8 3 3-8 8h-3z"/>
-      <path d="M1082 563h9M1084 563v-1h5v1M1083 565l1 9h7l1-9"/>
-    </g>
-    <text x="304" y="608" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">dsh-plugin</text>
-    <text x="304" y="625" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">点击展开全文</text>
-    <text x="1098" y="625" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">10 字</text>
+    <svg x="1030" y="560" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.4l2.65 5.37 5.93.86-4.29 4.18 1.01 5.9L12 16.92l-5.3 2.79 1.01-5.9-4.29-4.18 5.93-.86z"/>
+    </svg>
+    <svg x="1050" y="560" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/>
+      <path d="M15.5 8.5V6.8a2.3 2.3 0 0 0-2.3-2.3H6.8a2.3 2.3 0 0 0-2.3 2.3v6.4a2.3 2.3 0 0 0 2.3 2.3h1.7"/>
+    </svg>
+    <svg x="1070" y="560" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.8 19.2l1-4.1L16.4 4.5a2.1 2.1 0 0 1 3 0l.1.1a2.1 2.1 0 0 1 0 3L8.9 18.2l-4.1 1Z"/>
+      <path d="M14.8 6.1l3.1 3.1M5.8 15.1l3.1 3.1"/>
+    </svg>
+    <svg x="1090" y="560" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9BEAD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 7h15M9.5 7V5.2c0-.66.54-1.2 1.2-1.2h2.6c.66 0 1.2.54 1.2 1.2V7M7 7l.8 12.1c.05.77.7 1.4 1.5 1.4h5.4c.8 0 1.45-.63 1.5-1.4L17 7"/>
+      <path d="M10 11v5.5M14 11v5.5"/>
+    </svg>
+    <text x="304" y="608" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">此处是你复制的文本或图片，占位示意</text>
+    <text x="1098" y="625" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">17 字</text>
   </g>
 
   <rect x="40" y="40" width="1120" height="640" rx="24" fill="none" stroke="#E8DDCA"/>

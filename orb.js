@@ -117,8 +117,6 @@ $script:xaml = @'
               StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" Fill="#1A6B4F2F"/>
         <Path Data="M8.5,12 H13.5 M8.5,15.5 H12.5" Stroke="{StaticResource GlyphFill}" StrokeThickness="1.45"
               StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
-        <Path Data="M19.2,3.2 L19.9,5.1 L21.8,5.8 L19.9,6.5 L19.2,8.4 L18.5,6.5 L16.6,5.8 L18.5,5.1 Z"
-              Fill="#C9863B"/>
       </Canvas>
     </Viewbox>
   </Grid>

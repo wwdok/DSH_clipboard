@@ -28,7 +28,7 @@
   </defs>
 
   <rect width="1200" height="460" fill="#FBF7EF"/>
-  <text x="64" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" font-weight="700" fill="#3D3023">牛皮纸质感的悬浮球</text>
+  <text x="64" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" font-weight="700" fill="#3D3023">悬浮球</text>
   <text x="64" y="86" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#9A8770">默认 50% 透明、中等大小；拖动可以放到桌面任何位置</text>
 
   <!-- Orb -->
@@ -41,7 +41,6 @@
       <path d="M8 4H17A3 3 0 0 1 20 7V16" stroke="#5A432B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M5 8H14A3 3 0 0 1 17 11V18A3 3 0 0 1 14 21H8A3 3 0 0 1 5 18Z" stroke="#5A432B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="#6B4F2F" fill-opacity="0.12"/>
       <path d="M8.5 12H13.5M8.5 15.5H12.5" stroke="#5A432B" stroke-width="1.45" stroke-linecap="round"/>
-      <path d="M19.2 3.2L19.9 5.1L21.8 5.8L19.9 6.5L19.2 8.4L18.5 6.5L16.6 5.8L18.5 5.1Z" fill="#C9863B"/>
     </g>
   </g>
 

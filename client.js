@@ -34,7 +34,7 @@ window.__ModuleLoader__.load({
       'action.settings': '设置',
       'action.cancel': '取消',
       'capture.auto': '自动捕获文字/截图',
-      'capture.manual': '手动粘贴',
+      'capture.manual': '手动录入',
       'capture.active': '正在监听系统剪贴板',
       'capture.starting': '正在启动剪贴板监听…',
       'capture.manualState': '手动录入模式',
@@ -45,10 +45,10 @@ window.__ModuleLoader__.load({
       'capture.error.capture-error': '有一条文本未保存',
       'capture.error.watcher-start-failed': '剪贴板监听启动失败，正在重试',
       'capture.error.watcher-stopped': '剪贴板监听已停止，正在重试',
-      'capture.fallbackHint': '当前平台无法在后台读取系统剪贴板，自动模式只捕获本页内的复制；其他应用请改用手动粘贴。',
-      'capture.permissionHint': '当前无法读取剪贴板，请改用手动粘贴，或检查系统的剪贴板权限。',
+      'capture.fallbackHint': '当前平台无法在后台读取系统剪贴板，自动模式只捕获本页内的复制；其他应用请改用手动录入。',
+      'capture.permissionHint': '当前无法读取剪贴板，请改用手动录入，或检查系统的剪贴板权限。',
       'capture.switchedAuto': '已开启自动捕获',
-      'capture.switchedManual': '已切换为手动粘贴',
+      'capture.switchedManual': '已切换为手动录入',
       'rule.title': '每天 {time} 自动清空未收藏内容',
       'rule.body': '不同于windows系统自带的clipboard只能保留固定长度的剪贴板内容，而且还不能编辑。该插件不管你复制了10 条还是 100 条都会保留，只有你删除、收藏或清空会离开列表。清空只清理当日未收藏的记录。\n你可以在设置里设置每日清空的时间',
       'settings.title': '规则与设置',
@@ -82,7 +82,7 @@ window.__ModuleLoader__.load({
       'empty.today.title': '今天还没有复制内容',
       'empty.today.auto': '在任意应用里复制文字或截图，内容会自动出现在这里。',
       'empty.today.manual': '在上方输入或粘贴文字后保存；截图需要自动捕获模式。',
-      'empty.today.fallback': '当前平台只捕获本页内的复制；其他应用请切换到手动粘贴。',
+      'empty.today.fallback': '当前平台只捕获本页内的复制；其他应用请切换到手动录入。',
       'empty.favorites.title': '收藏夹还是空的',
       'empty.favorites.body': '在任意记录上点星标，它就会留在这里，不受每日清空影响。',
       'empty.search.title': '没有匹配的记录',
@@ -160,10 +160,10 @@ window.__ModuleLoader__.load({
       'action.settings': 'Settings',
       'action.cancel': 'Cancel',
       'capture.auto': 'Auto-capture text/screenshots',
-      'capture.manual': 'Paste manually',
+      'capture.manual': 'Manual input',
       'capture.active': 'Listening to the system clipboard',
       'capture.starting': 'Starting the clipboard listener…',
-      'capture.manualState': 'Manual paste mode',
+      'capture.manualState': 'Manual input mode',
       'capture.fallback': 'Capturing copies made on this page only',
       'capture.error.item-too-large': 'One oversized text item was not saved',
       'capture.error.image-too-large': 'One screenshot over 50 MB was not saved',
@@ -171,10 +171,10 @@ window.__ModuleLoader__.load({
       'capture.error.capture-error': 'One item could not be saved',
       'capture.error.watcher-start-failed': 'The clipboard listener could not start; retrying',
       'capture.error.watcher-stopped': 'The clipboard listener stopped; retrying',
-      'capture.fallbackHint': 'This platform cannot read the system clipboard in the background. Auto mode only captures copies made on this page; use manual paste for other apps.',
-      'capture.permissionHint': 'The clipboard cannot be read right now. Use manual paste, or check the system clipboard permission.',
+      'capture.fallbackHint': 'This platform cannot read the system clipboard in the background. Auto mode only captures copies made on this page; use manual input for other apps.',
+      'capture.permissionHint': 'The clipboard cannot be read right now. Use manual input, or check the system clipboard permission.',
       'capture.switchedAuto': 'Auto-capture is on',
-      'capture.switchedManual': 'Switched to manual paste',
+      'capture.switchedManual': 'Switched to manual input',
       'rule.title': 'Daily clearing at {time}; un-favorited items only',
       'rule.body': 'Unlike the clipboard built into Windows, which keeps a fixed amount of clipboard content and cannot edit it, this plugin preserves everything you copy — whether it is 10 items or 100. Items leave the list only when you delete, favorite, or clear them. Clearing removes only today\'s un-favorited records.\nYou can set the daily clearing time in Settings.',
       'settings.title': 'Rules & settings',
@@ -208,7 +208,7 @@ window.__ModuleLoader__.load({
       'empty.today.title': 'Nothing copied today yet',
       'empty.today.auto': 'Copy text or a screenshot in any app and it appears here.',
       'empty.today.manual': 'Type or paste text above and save it. Screenshots need auto-capture.',
-      'empty.today.fallback': 'This platform only captures copies made on this page; switch to manual paste for other apps.',
+      'empty.today.fallback': 'This platform only captures copies made on this page; switch to manual input for other apps.',
       'empty.favorites.title': 'No favorites yet',
       'empty.favorites.body': 'Star any item to keep it here, outside daily clearing.',
       'empty.search.title': 'No matching items',
@@ -539,7 +539,7 @@ html[data-platform='darwin'] .tl-page {
 }
 .tl-segment button {
   min-height: 29px;
-  padding: 0 11px;
+  padding: 0 9px;
   border: 1px solid transparent;
   border-radius: 7px;
   background: transparent;
@@ -2418,10 +2418,6 @@ html[data-platform='darwin'] .tl-page {
       h('path', {
         d: 'M8.5 12h5M8.5 15.5h4',
         stroke: 'url(#tl-orb-glyph)', strokeWidth: 1.45, strokeLinecap: 'round',
-      }),
-      h('path', {
-        d: 'M19.2 3.2l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7z',
-        fill: '#C9863B',
       }))
     }
 
@@ -2511,8 +2507,7 @@ html[data-platform='darwin'] .tl-page {
         'aria-hidden': true,
       },
       h('path', { d: 'M7.2 4.4h9.6a2 2 0 0 1 2 2v13.2a2 2 0 0 1-2 2H7.2a2 2 0 0 1-2-2V6.4a2 2 0 0 1 2-2Z' }),
-      h('path', { d: 'M8.7 8.8h6.6M8.7 12.3h6.6M8.7 15.8h3.9' }),
-      h('path', { d: 'M16.7 10.4l1.1 2.2 2.4.35-1.75 1.7.42 2.4-2.17-1.14-2.17 1.14.42-2.4-1.75-1.7 2.4-.35z', fill: 'currentColor', stroke: 'none' }))
+      h('path', { d: 'M8.7 8.8h6.6M8.7 12.3h6.6M8.7 15.8h3.9' }))
     }
 
     return {
