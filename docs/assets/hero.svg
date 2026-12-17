@@ -4,134 +4,151 @@
       <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#4E3B22" flood-opacity="0.14"/>
     </filter>
     <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#4E3B22" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#4E3B22" flood-opacity="0.06"/>
     </filter>
-    <filter id="orbShadow" x="-40%" y="-30%" width="180%" height="190%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3B2A16" flood-opacity="0.24"/>
-    </filter>
-    <linearGradient id="orbFill" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F3E1BD"/>
-      <stop offset="0.5" stop-color="#D9BD8A"/>
-      <stop offset="1" stop-color="#BD995F"/>
-    </linearGradient>
-    <radialGradient id="orbGloss" cx="0.28" cy="0.18" r="0.8">
-      <stop offset="0" stop-color="#FFFDF2" stop-opacity="0.55"/>
-      <stop offset="0.45" stop-color="#FFFDF2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF6DC"/>
-      <stop offset="0.5" stop-color="#D8B77F"/>
-      <stop offset="1" stop-color="#9D733F"/>
-    </linearGradient>
     <clipPath id="windowClip">
-      <rect x="40" y="40" width="1120" height="640" rx="28"/>
+      <rect x="40" y="40" width="1120" height="640" rx="24"/>
     </clipPath>
   </defs>
 
   <rect width="1200" height="720" fill="#FBF7EF"/>
   <g clip-path="url(#windowClip)">
-    <rect x="40" y="40" width="1120" height="640" fill="#FFFDF8"/>
-    <rect x="40" y="40" width="220" height="640" fill="#F7F0E3"/>
-    <rect x="259" y="40" width="1" height="640" fill="#E8DDCA"/>
+    <rect x="40" y="40" width="1120" height="640" fill="#FFFDFC"/>
+    <rect x="40" y="40" width="220" height="640" fill="#F7F6F3"/>
+    <rect x="259" y="40" width="1" height="640" fill="#E9E5DE"/>
 
-    <!-- Sidebar -->
-    <g transform="translate(74 72) scale(1.15)">
-      <rect x="8" y="6.5" width="20" height="26" rx="5" fill="#D9962E"/>
-      <rect x="8" y="6.5" width="20" height="26" rx="5" stroke="#B9781B" stroke-width="0.8"/>
-      <rect x="14" y="3" width="8" height="6.5" rx="2.4" fill="#8A5A16"/>
-      <rect x="17.2" y="5.1" width="1.6" height="1.8" rx="0.8" fill="#F4CC8A"/>
-      <path d="M12.4 15.2H23.6M12.4 20H23.6M12.4 24.8H19.4" stroke="#FFF4E2" stroke-width="2" stroke-linecap="round"/>
-      <path d="M25.1 22.1L26.25 24.42L28.8 24.79L26.95 26.57L27.38 29.08L25.1 27.9L22.82 29.08L23.25 26.57L21.4 24.79L23.95 24.42L25.1 22.1Z" fill="#FFF4E2"/>
+    <!-- DeepSeek Harness brand, top-left -->
+    <g transform="translate(62 64)">
+      <circle cx="12" cy="12" r="12" fill="#1D1D20"/>
+      <path d="M6 14c3-7 9-8 12-4 2 3 0 7-4 7-3 0-5-2-5-4 0 2 2 3 4 3" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <text x="144" y="100" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="21" font-weight="700" fill="#3D3023">剪贴板</text>
-    <text x="144" y="121" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#9A8770">CLIPBOARD</text>
+    <text x="92" y="83" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#1D1D20">deepseek</text>
+    <rect x="184" y="68" width="64" height="18" rx="9" fill="#2D2D31"/>
+    <text x="216" y="81" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#FFFFFF">HARNESS</text>
 
-    <rect x="64" y="164" width="172" height="42" rx="12" fill="#F1E4CE"/>
-    <circle cx="86" cy="185" r="4" fill="#D9962E"/>
-    <text x="102" y="190" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#4E3A25">今日</text>
-    <text x="182" y="190" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#B09A7C">38</text>
+    <rect x="64" y="112" width="172" height="36" rx="10" fill="#FFFFFF" stroke="#E7E2D9"/>
+    <circle cx="86" cy="130" r="7" stroke="#8C7D68" stroke-width="1.4"/>
+    <path d="M86 126V134M82 130H90" stroke="#8C7D68" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="104" y="135" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#4E463C">新会话</text>
 
-    <text x="84" y="246" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#89765F">收藏</text>
-    <text x="84" y="298" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#89765F">设置</text>
+    <!-- Sidebar navigation (simplified; unrelated workspace/account rows omitted) -->
+    <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" fill="#6F665A" font-size="13">
+      <circle cx="80" cy="180" r="4" fill="#D9962E"/>
+      <text x="98" y="185">OpenMotion</text>
 
-    <rect x="64" y="586" width="172" height="42" rx="12" fill="#FBF6EC" stroke="#E8DDCA"/>
-    <circle cx="85" cy="607" r="4" fill="#7EA56A"/>
-    <text x="99" y="612" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#8A7762">只保存在本机</text>
+      <rect x="74" y="203" width="12" height="12" rx="3" stroke="#8C7D68" stroke-width="1.3"/>
+      <text x="98" y="214">插件</text>
 
-    <!-- Header -->
-    <text x="286" y="92" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#A18E77">本地剪贴板</text>
-    <text x="286" y="137" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="34" font-weight="700" fill="#3D3023">剪贴板</text>
-    <text x="286" y="164" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#89765F">今天复制的文字和截图，随时找回来。</text>
-    <rect x="1018" y="108" width="108" height="34" rx="17" fill="#F4EFE5"/>
-    <circle cx="1039" cy="125" r="4" fill="#7EA56A"/>
-    <text x="1050" y="130" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6F5E48">正在监听</text>
+      <path d="M76 244h6v6h-6zM84 244h4v4h-4zM76 252h4v4h-4zM84 252h6v6h-6z" stroke="#8C7D68" stroke-width="1.2"/>
+      <text x="98" y="254">插件市场</text>
 
-    <!-- Rule card -->
-    <rect x="286" y="190" width="840" height="96" rx="18" fill="#FEF5E7" stroke="#F0D8B4"/>
-    <circle cx="320" cy="238" r="17" fill="#FBE7C7"/>
-    <circle cx="320" cy="238" r="7.5" stroke="#B9781B" stroke-width="2"/>
-    <path d="M320 233V238L324 241" stroke="#B9781B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="350" y="225" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="16" font-weight="700" fill="#3D3023">每天 00:00 自动清空未收藏内容</text>
-    <text x="350" y="249" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6F5B42">不同于固定长度的剪贴板：10 条还是 100 条都会保留，</text>
-    <text x="350" y="269" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6F5B42">只有删除、收藏或清空才会离开列表。</text>
+      <circle cx="80" cy="291" r="5" stroke="#8C7D68" stroke-width="1.3"/>
+      <path d="M80 288v3l2 1" stroke="#8C7D68" stroke-width="1.2" stroke-linecap="round"/>
+      <text x="98" y="296">自动化任务</text>
+    </g>
 
-    <!-- Orb toggle -->
-    <rect x="286" y="302" width="840" height="54" rx="15" fill="#FFFDF8" stroke="#E8DDCA"/>
-    <text x="310" y="335" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#4E3A25">悬浮球</text>
-    <rect x="1060" y="320" width="42" height="24" rx="12" fill="#D9962E"/>
-    <circle cx="1090" cy="332" r="8" fill="#FFF8EA"/>
+    <rect x="64" y="320" width="172" height="38" rx="10" fill="#EFEEEB"/>
+    <g transform="translate(76 331)">
+      <rect x="0" y="0" width="14" height="17" rx="3.5" stroke="#3D362E" stroke-width="1.4"/>
+      <rect x="4" y="-3" width="6" height="5" rx="1.8" fill="#3D362E"/>
+      <path d="M4 7h6M4 10h4" stroke="#3D362E" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <text x="98" y="344" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#2D241B">剪贴板</text>
 
-    <!-- Mode -->
-    <text x="286" y="388" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#4E3A25">录入方式</text>
-    <rect x="286" y="402" width="270" height="42" rx="12" fill="#F7F1E6" stroke="#E5D8C4"/>
-    <rect x="290" y="406" width="122" height="34" rx="9" fill="#FFFDF8" stroke="#E5D8C4"/>
-    <text x="310" y="428" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#4E3A25">自动捕获文字/截图</text>
-    <text x="436" y="428" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#8A7762">手动粘贴</text>
+    <circle cx="80" cy="384" r="4" fill="#A99A82"/>
+    <circle cx="86" cy="384" r="4" fill="#A99A82"/>
+    <text x="98" y="388" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#6F665A">更多</text>
 
-    <!-- Cards -->
+    <!-- Main header -->
+    <text x="286" y="83" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#A18E77">只保存在本机</text>
+    <text x="286" y="119" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="30" font-weight="700" fill="#3D3023">剪贴板</text>
+    <text x="286" y="142" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#89765F">今天复制的文字和截图，随时找回来。</text>
+
+    <rect x="822" y="73" width="150" height="32" rx="16" fill="#F4F3F0"/>
+    <circle cx="841" cy="89" r="4" fill="#6F9D58"/>
+    <text x="852" y="94" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6B6257">正在监听系统剪贴板</text>
+    <rect x="984" y="73" width="128" height="32" rx="10" fill="#FFFDFC" stroke="#E3DDD3"/>
+    <path d="M1008 89H996M1001 84L996 89L1001 94" stroke="#7A6C5B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1016" y="94" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#4E463C">返回对话</text>
+
+    <!-- Daily clearing card -->
+    <rect x="286" y="156" width="840" height="126" rx="16" fill="#FEF5E7" stroke="#F0D8B4"/>
+    <circle cx="320" cy="186" r="17" fill="#FBE7C7"/>
+    <circle cx="320" cy="186" r="7.5" stroke="#B9781B" stroke-width="2"/>
+    <path d="M320 181V186L324 189" stroke="#B9781B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="350" y="181" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#3D3023">每天 00:00 自动清空未收藏内容</text>
+    <text x="350" y="203" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">不同于windows系统自带的clipboard只能保留固定长度的剪贴板内容，而且还不能编辑。该插件不管你复制了10 条还是 100 条都会保留，只有你删</text>
+    <text x="350" y="220" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">除、收藏或清空会离开列表。清空只清理当日未收藏的记录。</text>
+    <text x="350" y="237" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#6F5B42">你可以在设置里设置每日清空的时间</text>
+    <text x="350" y="260" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#8B7152">下次清空：12/18 02:00 · 还有 12 小时 54 分钟</text>
+    <rect x="1034" y="168" width="50" height="26" rx="7" fill="#FFF9EF" stroke="#E7C99B"/>
+    <text x="1059" y="185" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#5B4933">设置</text>
+
+    <!-- Floating orb switch -->
+    <rect x="286" y="294" width="840" height="42" rx="12" fill="#FFFDFC" stroke="#E8E3DA"/>
+    <text x="308" y="321" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#4E3A25">悬浮球</text>
+    <text x="1000" y="321" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#A18E77">已显示</text>
+    <rect x="1059" y="306" width="42" height="22" rx="11" fill="#2D2D30"/>
+    <circle cx="1088" cy="317" r="7.5" fill="#FFFDFC"/>
+
+    <!-- Input mode -->
+    <text x="286" y="360" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#4E3A25">录入方式</text>
+    <rect x="286" y="372" width="270" height="38" rx="10" fill="#F5F3EF" stroke="#E7E1D7"/>
+    <rect x="290" y="376" width="126" height="30" rx="8" fill="#FFFDFC" stroke="#E7E1D7"/>
+    <text x="300" y="396" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#3D3023">自动捕获文字/截图</text>
+    <text x="432" y="396" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#8A7C69">手动粘贴</text>
+
+    <!-- Toolbar -->
+    <rect x="286" y="420" width="166" height="32" rx="9" fill="#F5F3EF"/>
+    <rect x="289" y="423" width="74" height="26" rx="7" fill="#FFFDFC" stroke="#E7E1D7"/>
+    <text x="300" y="440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" font-weight="600" fill="#3D3023">今日 44</text>
+    <text x="380" y="440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#8A7C69">收藏 4</text>
+    <rect x="760" y="420" width="250" height="32" rx="8" fill="#FFFDFC" stroke="#E3DDD3"/>
+    <circle cx="777" cy="434" r="5" stroke="#A99B87" stroke-width="1.2"/>
+    <path d="M781 438L786 443" stroke="#A99B87" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="794" y="440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#B1A492">搜索当前列表…</text>
+    <rect x="1022" y="420" width="86" height="32" rx="8" fill="#FFFDFC" stroke="#E3DDD3"/>
+    <text x="1065" y="440" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#B45454">清空今日</text>
+
+    <!-- Stacked list cards -->
     <g filter="url(#cardShadow)">
-      <rect x="286" y="470" width="410" height="160" rx="16" fill="#FFFFFF" stroke="#E6DAC6"/>
-      <rect x="286" y="470" width="410" height="160" rx="16" fill="#FFFDF8" stroke="#EDE2D0"/>
+      <rect x="286" y="462" width="840" height="80" rx="12" fill="#FFFDFC" stroke="#E8E2D8"/>
+      <rect x="286" y="550" width="840" height="80" rx="12" fill="#FFFDFC" stroke="#E8E2D8"/>
     </g>
-    <rect x="308" y="492" width="58" height="21" rx="7" fill="#FBF2E4"/>
-    <text x="318" y="507" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#9B7B4E">自动捕获</text>
-    <text x="378" y="507" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#A9967D">14:32</text>
-    <circle cx="654" cy="503" r="12" fill="#FBF2E4"/>
-    <path d="M654 498.5L655.3 502.2L659 503.5L655.3 504.8L654 508.5L652.7 504.8L649 503.5L652.7 502.2L654 498.5Z" fill="#C9863B"/>
-    <text x="308" y="542" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#3D3023">项目周报：本周完成了剪贴板的历史</text>
-    <text x="308" y="565" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#3D3023">记录、截图归档和每日清空规则，下周继续</text>
-    <text x="308" y="588" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#3D3023">打磨桌面悬浮球。</text>
-    <text x="308" y="612" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#B09A7C">保存为草稿 · 可继续编辑</text>
 
-    <g filter="url(#cardShadow)">
-      <rect x="716" y="470" width="410" height="160" rx="16" fill="#FFFDF8" stroke="#EDE2D0"/>
+    <!-- Card 1 -->
+    <rect x="304" y="474" width="58" height="18" rx="6" fill="#FBF2E4"/>
+    <text x="313" y="487" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#9B7B4E">自动捕获</text>
+    <text x="372" y="487" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#A9967D">13:04</text>
+    <g stroke="#C9BEAD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1036 477l1.3 2.3 2.7.4-2 1.9.5 2.7-2.5-1.4-2.5 1.4.5-2.7-2-1.9 2.7-.4z"/>
+      <rect x="1051" y="477" width="8" height="10" rx="2"/>
+      <path d="M1053 475h4v2h-4zM1054 481h4M1054 484h3"/>
+      <path d="M1067 486l8-8 3 3-8 8h-3z"/>
+      <path d="M1082 475h9M1084 475v-1h5v1M1083 477l1 9h7l1-9"/>
     </g>
-    <rect x="738" y="490" width="154" height="118" rx="10" fill="#F0E3CD"/>
-    <rect x="752" y="504" width="126" height="12" rx="4" fill="#D9C19A"/>
-    <rect x="752" y="526" width="96" height="8" rx="4" fill="#E4D1B1"/>
-    <rect x="752" y="543" width="112" height="8" rx="4" fill="#E4D1B1"/>
-    <rect x="752" y="560" width="76" height="8" rx="4" fill="#E4D1B1"/>
-    <rect x="914" y="494" width="54" height="21" rx="7" fill="#F3EADB"/>
-    <text x="924" y="509" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#A28B6C">截图</text>
-    <text x="914" y="552" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#3D3023">截图会自动归档为 PNG</text>
-    <text x="914" y="575" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#89765F">目录、大小、收藏都可以自己管理</text>
-    <text x="914" y="606" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#B09A7C">点击缩略图预览原图</text>
+    <text x="304" y="520" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">项目周报：本周完成了剪贴板历史、截图归档和每日清空规则，下周继续打磨桌面悬浮球。</text>
+    <text x="304" y="537" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">保存为草稿 · 可继续编辑</text>
+    <text x="1098" y="537" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">88 字</text>
 
-    <!-- Paper orb -->
-    <g transform="translate(1004 574)">
-      <circle cx="48" cy="48" r="46" fill="#3B2A16" fill-opacity="0.12" filter="url(#orbShadow)"/>
-      <circle cx="48" cy="48" r="42" fill="url(#orbFill)" stroke="url(#rim)" stroke-width="2"/>
-      <circle cx="48" cy="48" r="31" fill="url(#orbGloss)"/>
-      <g transform="translate(32 32) scale(1.25)">
-        <path d="M8 4H17A3 3 0 0 1 20 7V16" stroke="#5A432B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M5 8H14A3 3 0 0 1 17 11V18A3 3 0 0 1 14 21H8A3 3 0 0 1 5 18Z" stroke="#5A432B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="#6B4F2F" fill-opacity="0.12"/>
-        <path d="M8.5 12H13.5M8.5 15.5H12.5" stroke="#5A432B" stroke-width="1.45" stroke-linecap="round"/>
-        <path d="M19.2 3.2L19.9 5.1L21.8 5.8L19.9 6.5L19.2 8.4L18.5 6.5L16.6 5.8L18.5 5.1Z" fill="#C9863B"/>
-      </g>
+    <!-- Card 2 -->
+    <rect x="304" y="562" width="58" height="18" rx="6" fill="#FBF2E4"/>
+    <text x="313" y="575" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#9B7B4E">自动捕获</text>
+    <text x="372" y="575" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="9.5" fill="#A9967D">13:03</text>
+    <g stroke="#C9BEAD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1036 565l1.3 2.3 2.7.4-2 1.9.5 2.7-2.5-1.4-2.5 1.4.5-2.7-2-1.9 2.7-.4z"/>
+      <rect x="1051" y="565" width="8" height="10" rx="2"/>
+      <path d="M1053 563h4v2h-4zM1054 569h4M1054 572h3"/>
+      <path d="M1067 574l8-8 3 3-8 8h-3z"/>
+      <path d="M1082 563h9M1084 563v-1h5v1M1083 565l1 9h7l1-9"/>
     </g>
+    <text x="304" y="608" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#3D3023">dsh-plugin</text>
+    <text x="304" y="625" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">点击展开全文</text>
+    <text x="1098" y="625" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10" fill="#B09A7C">10 字</text>
   </g>
 
-  <rect x="40" y="40" width="1120" height="640" rx="28" stroke="#E8DDCA" filter="url(#windowShadow)"/>
-  <rect x="40" y="40" width="1120" height="640" rx="28" fill="none" stroke="#E8DDCA"/>
+  <rect x="40" y="40" width="1120" height="640" rx="24" fill="none" stroke="#E8DDCA"/>
+  <rect x="40" y="40" width="1120" height="640" rx="24" stroke="#E8DDCA" filter="url(#windowShadow)"/>
+  <rect x="40" y="40" width="1120" height="640" rx="24" fill="none" stroke="#E8DDCA"/>
   <text x="1116" y="704" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="11" fill="#B4A189">界面示意图 · 非截图</text>
 </svg>

@@ -62,7 +62,7 @@
   <g filter="url(#cardShadow)">
     <rect x="840" y="125" width="320" height="190" rx="20" fill="url(#step3)" stroke="#E8D1AC"/>
   </g>
-  <rect x="866" y="149" width="74" height="26" rx="9" fill="#FFFDF8" stroke="#EBD6B2"/>
+  <rect x="866" y="149" width="106" height="26" rx="9" fill="#FFFDF8" stroke="#EBD6B2"/>
   <text x="879" y="167" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#9B7B4E">03 · 每日清空</text>
   <g transform="translate(1089 142)">
     <circle cx="24" cy="25" r="25" fill="#FEF5E7" stroke="#D8BE92"/>
